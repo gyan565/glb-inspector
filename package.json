@@ -1,0 +1,21 @@
+{
+  "name": "glb-inspector",
+  "version": "1.2.0",
+  "description": "Browser-only GLB inspector and texture compressor. No login, no server.",
+  "main": "src/glb.js",
+  "scripts": {
+    "test": "node --test test/glb.test.js"
+  },
+  "keywords": [
+    "glb",
+    "gltf",
+    "3d",
+    "threejs",
+    "compressor",
+    "inspector"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
